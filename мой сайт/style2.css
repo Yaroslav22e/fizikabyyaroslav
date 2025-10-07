@@ -1,0 +1,23 @@
+.a {
+    text-align: center;
+    margin-top: 90px;
+}
+.gg {
+    display: inline-block;
+    background-color: rgb(201, 225, 245);
+    margin-top: 90px;
+}
+.ggg { 
+    text-align: center;
+    margin-top: 180px;
+}
+img {
+    margin-top: 40px;
+    width: 409px;
+    height: 370px;
+    float: right;
+}
+.ggggg {
+    display: inline-block;
+    background-color: brown;
+}

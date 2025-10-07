@@ -1,0 +1,25 @@
+/* Общее выравнивание */
+body {
+   margin: 0;
+   padding: 0;
+}
+/* Выровнял текст по центру */
+.gg {
+    text-align: center;
+}
+/* Далее подровнял картинки */
+.ggg {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-100%);
+}
+.gggg {
+  position: absolute;
+  left: 50%;
+}
+.na {
+  display: flex;
+  justify-content: center;    
+  align-items: flex-end;      
+  height: 300px;                   
+}
